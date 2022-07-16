@@ -1,4 +1,4 @@
 Welcome to the SantasCrafting wiki!
-* Permission
+* [Permissions](https://github.com/Santas-Spy/SantasCrafting/wiki/Permissions)
 * Commands
 * items.yml
