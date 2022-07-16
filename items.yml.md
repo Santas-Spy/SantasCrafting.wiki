@@ -6,7 +6,7 @@ placeholder:
     1:
       type: <enchantment name>
       level: <level>
-  name: <name>
+  name: "<name>"
   lore:
     line1: <Line 1>
     line2: <Line 2>
@@ -36,7 +36,7 @@ Example:
 ```yaml
 Knockback-Stick:
   type: stick
-  name: &cKnockback Stick
+  name: "&cKnockback Stick"
   lore: 
     line1: Knock your foes into tomorrow
   enchantments:
